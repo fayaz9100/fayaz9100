@@ -103,14 +103,17 @@ Turning data into actionable insights through analytics, visualization, and inte
 
 ---
 
-# 🤝 Connect With Me
+## 🤝 Connect With Me
 
-📧 **Email:** your-email@gmail.com
+📧 **Email:** <a href="mailto:shaikfayazahammed7@gmail.com">shaikfayazahammed7@gmail.com</a>
 
-💼 **LinkedIn:** https://linkedin.com/in/your-profile
+💼 **LinkedIn:** <a href="https://www.linkedin.com/in/shaik-fayaz-ahammed/" target="_blank">linkedin.com/in/shaik-fayaz-ahammed</a>
 
-💻 **GitHub:** https://github.com/fayaz9100
+💻 **GitHub:** <a href="https://github.com/fayaz9100" target="_blank">github.com/fayaz9100</a>
 
+📱 <strong>Phone:</strong> <a href="tel:+919100850763">+91 9100850763</a>
+
+📍 **Location:** Andhra Pradesh, India
 ---
 
 <div align="center">
