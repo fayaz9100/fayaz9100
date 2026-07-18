@@ -1,135 +1,138 @@
 <div align="center">
 
-# Hi there, I'm Shaik Fayaz Ahammed 👋
+# 👋 Hi, I'm Shaik Fayaz Ahammed
 
-### Data Analytics • Data Science • Machine Learning
+### 💻 Data Analytics | 📊 Power BI | 🐍 Python | 🗄️ SQL | 🤖 Machine Learning
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=500&lines=Data+Analytics+Enthusiast;Power+BI+Developer;Python+Programmer;SQL+Developer;Machine+Learning+Learner" />
+Turning data into actionable insights through analytics, visualization, and intelligent solutions.
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Power+BI+Developer;Python+Enthusiast;Machine+Learning+Learner;Always+Learning+New+Technologies" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-I'm a Computer Science (Data Science) student passionate about solving real-world problems using data.
+🎓 **B.Tech – Computer Science & Engineering (Data Science)**
 
-I enjoy building projects with **Python, SQL, Power BI, Tableau, and Machine Learning** while continuously learning modern analytics technologies.
+📊 Passionate about Data Analytics, Business Intelligence, Data Visualization and Machine Learning.
 
-- 🎓 B.Tech – Computer Science & Engineering (Data Science)
-- 📊 Interested in Data Analytics & Business Intelligence
-- 🤖 Exploring Machine Learning & Generative AI
-- 🌱 Always learning something new
+💡 I enjoy solving real-world problems using data and building meaningful dashboards and predictive models.
+
+🌱 Currently learning **Machine Learning, Deep Learning, Generative AI, and Advanced Power BI.**
 
 ---
 
-## 🛠 Tech Stack
+# 🛠️ Tech Stack
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,mysql"/>
-</p>
-
-### Analytics & Visualization
+### 👨‍💻 Programming
 
 <p>
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fayaz9100&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz9100&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=fayaz9100&theme=tokyonight)
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode"/>
 </p>
 
-### Python Libraries
+### 📊 Data Analytics
 
+- Python
+- SQL
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
+
+### 📈 Business Intelligence
+
+- Power BI
+- Tableau
+- Microsoft Excel
+
+### 🤖 Machine Learning
+
 - Scikit-learn
 - Flask
+- Model Deployment
 
 ---
 
 # 📂 Featured Projects
 
-### 📊 Bellabeat Fitness Analytics
+## 📊 Bellabeat Fitness Data Analytics
 
-✔ SQL Data Analysis
-
-✔ Python Exploratory Data Analysis
-
-✔ Interactive Power BI Dashboard
-
-✔ Business Insights & Recommendations
+- SQL Data Analysis
+- Python Exploratory Data Analysis
+- Interactive Power BI Dashboard
+- Business Insights & Recommendations
 
 ---
 
-### 🏡 House Price Prediction
+## 🏠 House Price Prediction
 
-Machine Learning model using Gradient Boosting with Flask deployment.
-
----
-
-### 💳 Online Payment Fraud Detection
-
-Machine Learning classification model for detecting fraudulent online transactions.
+- Machine Learning Model
+- Gradient Boosting
+- Flask Web Application
 
 ---
 
-## 📈 GitHub Analytics
+## 💳 Online Payment Fraud Detection
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fayaz9100&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz9100&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=fayaz9100&theme=tokyonight&hide_border=true"/>
-
-</p>
+- Machine Learning Classification
+- Fraud Detection
+- Flask Deployment
 
 ---
 
-## 🌱 Currently Learning
+# 📜 Certifications
+
+- AI-ML Virtual Internship
+- Google Android Developer Virtual Internship
+- Google AI/ML Internship
+- Altair Data Science Master Virtual Internship
+- IBM Generative AI
+- Palo Alto Cyber Security Virtual Internship
+
+---
+
+# 🌱 Currently Learning
 
 - Machine Learning
 - Deep Learning
-- Power BI
-- Tableau
 - Generative AI
+- Data Engineering
+- Advanced Power BI
 
 ---
 
-## 🤝 Connect With Me
+# 🤝 Connect With Me
 
-<p>
+📧 **Email:** your-email@gmail.com
 
-<a href="https://github.com/fayaz9100">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+💼 **LinkedIn:** https://linkedin.com/in/your-profile
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-</p>
+💻 **GitHub:** https://github.com/fayaz9100
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my GitHub!
+## ⭐ Featured Repository
 
-*"Without data, you're just another person with an opinion."* — W. Edwards Deming
+📊 **Bellabeat Fitness Data Analytics**
+
+SQL • Python • Power BI • Data Visualization • Business Intelligence
+
+➡️ https://github.com/fayaz9100/Strava_Fitness_Project
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Quote
+
+*"Data is valuable only when transformed into meaningful insights."*
+
+⭐ Thanks for visiting my profile!
 
 </div>
