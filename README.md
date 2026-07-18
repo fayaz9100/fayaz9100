@@ -34,10 +34,11 @@ I enjoy building projects with **Python, SQL, Power BI, Tableau, and Machine Lea
 ### Analytics & Visualization
 
 <p>
-<img src="https://skillicons.dev/icons?i=github,vscode"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fayaz9100&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz9100&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=fayaz9100&theme=tokyonight)
 </p>
 
 ### Python Libraries
