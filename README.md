@@ -66,6 +66,16 @@ Turning data into actionable insights through analytics, visualization, and inte
 
 ---
 
+## 🚀 Featured Projects
+
+### 🧠 Mental Health Tech EDA
+Exploratory Data Analysis of workplace mental health in the technology industry using Python. The project explores demographic trends, treatment patterns, workplace support, and organizational factors through data visualization and statistical analysis.
+
+**Tech Stack:** Python • Pandas • NumPy • Matplotlib • Seaborn • Jupyter Notebook
+
+🔗 Repository: https://github.com/your-username/Mental_Health_Tech_EDA
+
+---
 ## 🏠 House Price Prediction
 
 - Machine Learning Model
